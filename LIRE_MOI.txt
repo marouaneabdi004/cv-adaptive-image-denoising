@@ -1,0 +1,19 @@
+DÉMARRAGE
+
+1. Décompresser entièrement le fichier ZIP.
+2. Garder le notebook .ipynb et le dossier images dans le même dossier.
+3. Ouvrir ce dossier dans Jupyter ou VS Code, puis ouvrir le notebook.
+4. Sélectionner un noyau Python et exécuter les cellules dans l’ordre.
+
+Le dossier images contient camera.png et chelsea.png.
+Les images se chargent directement depuis ces fichiers. Aucun téléchargement
+et aucun bloc de données encodées ne sont nécessaires dans le code.
+
+Dépendances : numpy, scipy, matplotlib, Pillow.
+Si nécessaire : pip install numpy scipy matplotlib pillow
+
+Photographie Camera : Lav Varshney, CC0.
+Photographie Chelsea : Stefan van der Walt, CC0.
+Source : scikit-image v0.25.2, https://scikit-image.org/docs/stable/api/skimage.data.html
+Les scores comparent la reconstruction à la photographie de référence après
+ajout d’un bruit numérique contrôlé.
